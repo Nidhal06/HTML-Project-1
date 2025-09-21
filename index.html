@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nidhal Gharbi</title>
+    
+</head>
+<body>
+    <nav>
+        <h1>Welcome to my website</h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I'm <strong>Nidhal Gharbi</strong>, a junior web developer passionate about designing and developing responsive, user-friendly, and modern websites.</p>
+            <img src="assets/profile.jpg" alt="Nidhal Gharbi" width="250">
+        </section>
+
+        <section id="work">
+            <h2>My Work</h2>
+            <p>Here are some of the projects I’ve worked on recently:</p>
+            <ul>
+                <li><strong>PFE :</strong> Coworking management system (Angular + Spring Boot).</li>
+            </ul>
+            <h3>Demo Video</h3>
+            <video width="400" controls>
+                <source src="assets/demo.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <section id="resume">
+            <h2>Resume</h2>
+            <p>Download my resume below to learn more about my skills, education, and experience.</p>
+            <a href="assets/resume.pdf" target="_blank" download>click here</a>
+            <h3>Background Music</h3>
+            <audio controls>
+                <source src="assets/music.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Feel free to send me a message using the form below:</p>
+            <form action="mailto:nidhalgharbi5@gmail.com" method="post" enctype="text/plain">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject">
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Nidhal Gharbi. All rights reserved.</p>
+    </footer>
+</body>
+</html>
